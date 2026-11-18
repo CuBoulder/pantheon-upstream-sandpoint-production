@@ -20,7 +20,7 @@
     "require": {
         "composer/installers": "^2.1",
         "cweagans/composer-patches": "^2.0",
-        "drush/drush": "^14",
+        "drush/drush": "^13",
         "oomphinc/composer-installers-extender": "^2.0",
         "pantheon-systems/upstream-management": "^1.0",
         "pantheon-upstreams/upstream-configuration": "dev-main || dev-master"
@@ -133,7 +133,7 @@
             "wikimedia/composer-merge-plugin": true
         },
         "audit": {
-            "ignore": ["SA-CONTRIB-2026-335"],
+            "ignore": ["PKSA-4s4z-t146-6123"],
             "block-insecure": false
         }
     },
